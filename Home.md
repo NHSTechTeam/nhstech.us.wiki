@@ -1,1 +1,1 @@
-Welcome to the nhstech.us wiki!
+Welcome to the Tech Team Wiki
